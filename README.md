@@ -10,6 +10,16 @@
   <img src="https://readme-typing-svg.demolab.com/?font=monospace&amp;size=20&amp;duration=2600&amp;pause=0&amp;color=355570&amp;width=480&amp;height=40&amp;vCenter=true&amp;repeat=false&amp;lines=build+%C2%B7+automate+%C2%B7+snowboard" alt="build · automate · snowboard" width="480" height="40">
 </picture>
 
+<a href="https://play.google.com/store/apps/details?id=com.htleestudio.onslope">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/heetae-L/heetae-L/main/assets/onslope-card-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/heetae-L/heetae-L/main/assets/onslope-card-light.svg">
+    <img src="https://raw.githubusercontent.com/heetae-L/heetae-L/main/assets/onslope-card-light.svg" alt="OnSlope · Explore ski resorts, maps, and local forecasts. View on Google Play." width="960">
+  </picture>
+</a>
+
+<p><a href="https://apps.apple.com/kr/app/id6836821318">OnSlope on the App Store</a></p>
+
 <a href="https://play.google.com/store/apps/details?id=com.htleestudio.duoflex">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/heetae-L/heetae-L/main/assets/duo-flex-card-dark.svg">
