@@ -14,17 +14,17 @@
 <div>
 <a href="https://play.google.com/store/apps/details?id=com.htleestudio.onslope"><picture><source
     media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/heetae-L/heetae-L/main/assets/onslope-card-dark.svg?v=2-play#play"><source
+    srcset="https://raw.githubusercontent.com/heetae-L/heetae-L/8d1e8facb96dea81f3e38c01e73d5210c152957a/assets/onslope-card-dark.svg?v=2-play#play"><source
     media="(prefers-color-scheme: light)"
-    srcset="https://raw.githubusercontent.com/heetae-L/heetae-L/main/assets/onslope-card-light.svg?v=2-play#play"><img
-    src="https://raw.githubusercontent.com/heetae-L/heetae-L/main/assets/onslope-card-light.svg?v=2-play#play"
+    srcset="https://raw.githubusercontent.com/heetae-L/heetae-L/8d1e8facb96dea81f3e38c01e73d5210c152957a/assets/onslope-card-light.svg?v=2-play#play"><img
+    src="https://raw.githubusercontent.com/heetae-L/heetae-L/8d1e8facb96dea81f3e38c01e73d5210c152957a/assets/onslope-card-light.svg?v=2-play#play"
     width="80%"
     alt="OnSlope · Explore ski resorts, maps, and local forecasts. Get it on Google Play."></picture></a><a href="https://apps.apple.com/kr/app/id6836821318"><picture><source
     media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/heetae-L/heetae-L/main/assets/onslope-card-dark.svg?v=2-app-store#app-store"><source
+    srcset="https://raw.githubusercontent.com/heetae-L/heetae-L/8d1e8facb96dea81f3e38c01e73d5210c152957a/assets/onslope-card-dark.svg?v=2-app-store#app-store"><source
     media="(prefers-color-scheme: light)"
-    srcset="https://raw.githubusercontent.com/heetae-L/heetae-L/main/assets/onslope-card-light.svg?v=2-app-store#app-store"><img
-    src="https://raw.githubusercontent.com/heetae-L/heetae-L/main/assets/onslope-card-light.svg?v=2-app-store#app-store"
+    srcset="https://raw.githubusercontent.com/heetae-L/heetae-L/8d1e8facb96dea81f3e38c01e73d5210c152957a/assets/onslope-card-light.svg?v=2-app-store#app-store"><img
+    src="https://raw.githubusercontent.com/heetae-L/heetae-L/8d1e8facb96dea81f3e38c01e73d5210c152957a/assets/onslope-card-light.svg?v=2-app-store#app-store"
     width="20%"
     alt="Download OnSlope on the App Store."></picture></a>
 </div>
